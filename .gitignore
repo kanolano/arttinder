@@ -1,0 +1,22 @@
+node_modules
+dist
+.DS_Store
+*.local
+
+# test artifacts
+test-results
+playwright-report
+
+# sandbox scaffolding created in this working directory, not project files
+.claude/
+.bashrc
+.bash_profile
+.gitconfig
+.gitmodules
+.idea
+.mcp.json
+.profile
+.ripgreprc
+.vscode
+.zprofile
+.zshrc
